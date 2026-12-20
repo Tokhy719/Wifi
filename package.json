@@ -1,0 +1,17 @@
+{
+  "name": "router-officer-3d",
+  "version": "1.0.0",
+  "description": "الظابط نت 3D - تطبيق أندرويد للتحكم في الراوتر ومستخرج أوامر JS",
+  "private": true,
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
